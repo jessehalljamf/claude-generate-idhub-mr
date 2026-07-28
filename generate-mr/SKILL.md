@@ -9,7 +9,10 @@ description: >
   mapping scenario (e.g., "map OneRoster fields to IDHub attributes", "assign AD OU
   based on employee type", "generate a username policy", "write a correlation rule")
   even if they don't use the phrase "MR". If the user shows existing MR code and wants
-  it modified, reviewed, or explained, use this skill.
+  it modified, reviewed, or explained, use this skill. Also trigger when the user asks why
+  a PVP/pipeline run had failures or asks to examine a `pvp.log` file — see
+  `references/debugging-pvp-logs.md` for the log-triage recipe (these logs can exceed 1GB
+  and must never be read in full).
 ---
 
 # IDHub MR Language — Code Generation Guide
@@ -348,5 +351,8 @@ let key exact b idautoPersonHRID = identifier
 
 - `references/builtins.md` — Quick-reference table of every built-in with signature and example
 - `references/patterns.md` — Extended real-world patterns for common scenarios
+- `references/debugging-pvp-logs.md` — How to triage a `pvp.log` (PVP run log) for the root
+  cause of failures without reading the whole file — these logs can be hundreds of MB to
+  >1GB. Read this before grepping a `pvp.log` for the first time in a session.
 
 Read these if you need more detail on a specific built-in or pattern beyond what's in this file.

@@ -20,10 +20,11 @@ Triggers when you:
 
 ```
 generate-mr/
-├── SKILL.md                # Core skill — MR syntax, built-ins, patterns, templates
+├── SKILL.md                     # Core skill — MR syntax, built-ins, patterns, templates
 └── references/
-    ├── builtins.md         # Full reference for MR built-in functions
-    └── patterns.md         # Common MR patterns by use case
+    ├── builtins.md              # Full reference for MR built-in functions
+    ├── patterns.md              # Common MR patterns by use case
+    └── debugging-pvp-logs.md    # Triaging pvp.log (PVP run logs) for failure root causes
 ```
 
 ## Quick Reference
